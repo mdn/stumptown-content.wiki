@@ -20,6 +20,8 @@ Something about guides.
 
 * [CORS settings attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/CORS_settings_attributes): Some HTML elements that provide support for CORS, such as `<img>` or `<video>`, have a crossorigin attribute (crossOrigin property), which lets you configure the CORS requests for the element's fetched data.
 
+* ...
+
 ## Reference
 
 ### HTML elements
