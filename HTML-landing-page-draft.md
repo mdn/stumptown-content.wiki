@@ -28,9 +28,9 @@ Something about guides.
 
 HTML consists of elements, each of which may be modified by some number of attributes. HTML documents are connected to each other with links.
 
-* [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a): The HTML <a> element (or anchor element), along with its href attribute, creates a hyperlink to other web pages, files, locations within the same page, email addresses, or any other URL.
+* [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a): The HTML `<a>` element (or anchor element), along with its href attribute, creates a hyperlink to other web pages, files, locations within the same page, email addresses, or any other URL.
 
-* [`<abbr>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr): The HTML Abbreviation element (<abbr>) represents an abbreviation or acronym; the optional title attribute can provide an expansion or description for the abbreviation.
+* [`<abbr>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr): The HTML Abbreviation element (`<abbr>`) represents an abbreviation or acronym; the optional title attribute can provide an expansion or description for the abbreviation.
 
 * ...
 
