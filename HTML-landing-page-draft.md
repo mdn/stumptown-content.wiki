@@ -24,20 +24,6 @@ Something about guides.
 
 ## Reference
 
-### HTML elements
+* [HTML elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element): This page lists all the HTML elements, which are created using tags.
 
-HTML consists of elements, each of which may be modified by some number of attributes. HTML documents are connected to each other with links.
-
-* [`<a>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a): The HTML `<a>` element (or anchor element), along with its href attribute, creates a hyperlink to other web pages, files, locations within the same page, email addresses, or any other URL.
-
-* [`<abbr>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr): The HTML Abbreviation element (`<abbr>`) represents an abbreviation or acronym; the optional title attribute can provide an expansion or description for the abbreviation.
-
-* ...
-
-### HTML global attributes
-
-Global attributes are attributes common to all HTML elements; they can be used on all elements, though they may have no effect on some elements.
-
-* [`accesskey`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/accesskey): Provides a hint for generating a keyboard shortcut for the current element. This attribute consists of a space-separated list of characters. The browser should use the first one that exists on the computer keyboard layout.
-
-* ...
+* [HTML global attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes): Global attributes are attributes common to all HTML elements; they can be used on all elements, though they may have no effect on some elements.
