@@ -4,7 +4,7 @@ HTML (HyperText Markup Language) is the most basic building block of the Web. It
 
 ...
 
-## Learning HTML
+## Learn HTML
 
 Our HTML Learning Area features multiple modules that teach HTML from the ground up — no previous knowledge required.
 
