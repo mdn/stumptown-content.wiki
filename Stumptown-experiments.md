@@ -2,6 +2,10 @@ The idea here is to collect together a summary of the experiments we will carry 
 
 This summary should hopefully let us know at a glance if we are missing anything.
 
+For each experiment we start to plan, we'll write a more detailed plan that explains the experiment and its component parts. When we come to work on an experiment, we'll write it up as an Epic with user stories in our [sprints repo](https://github.com/mdn/sprints/issues).
+
+# CURRENT EXPERIMENTS
+
 ## HTML docs experiment
 * Owner: Will
 * Priority: High
@@ -32,6 +36,8 @@ The failure case is pretty similar for all of these assumptions — these all re
 * [More detailed plan](https://github.com/mdn/stumptown-content/blob/master/project-docs/stumptown-html-experiment.md)
 * [User stories/Epic](https://github.com/mdn/sprints/issues/2123)
 
+# FUTURE EXPERIMENTS
+
 ## More complex sidebars
 * Owner: ?
 * Priority: ?
@@ -56,29 +62,48 @@ The failure case is pretty similar for all of these assumptions — these all re
 * User stories/Epic
 
 
-## Raw list of features we need/experiments/questions
+# RAW LIST OF FEATURES/EXPERIMENTS/QUESTIONS
+
+## Content components
+
 * BCD rendering
 * Specification tables
 * Interactive examples
-* Making L10n work (worth looking in to machine translations?)
-* More complex sidebars (building on the simple sidebars in the HTML experiment)
 * Live examples (what about LA examples. Could we use Glitch?)
 * Get guides working
 * Get other types of page working (WebAPI and their foibles, like inheritance)
 * For WebAPI pages, figure out how to get mixins/inheritance working
+* Consolidate page types (e.g. less than 38?)
+* We use definition lists a lot. They don’t work in markdown. Can we use them, or should we simplify? 
+* Inside each docset, what pages should we migrate over, if not 100% (WebAPI, we’re mainly looking at you here)
+* Measure how much the different content sets are edited in a certain time period — HTML, CSS, JS, etc., to see how much of a problem this is likely to be.
+* Breadth — we have 38 page types. So far, in the HTML experiment, we are only exploring about 3 or 4. What will the code and the contribution process look like when we have 20, or 30? Will this cause Stumptown to get too complex? We should explore creating some other diverse page type recipes and rendering them, to see what this looks like.
+
+## Page structural features
+
+* More complex sidebars (building on the simple sidebars in the HTML experiment)
+
+## L10n
+
+* Making L10n work (worth looking in to machine translations?)
+* L10n is not a part of the HTML experiment. Perhaps we should do this as a separate experiment?
+* A research spike on what pages we need to translate for a locale to be effective. E.g. reference pages probably don't need translations, but we should probably translate our guides and learning pages...having guidelines on this would make locale projects easier to justify.
+
+## General MDN platform features
+
+* We should research whether an existing product exists that we could use to serve the need Stumptown is aimed at
 * Logins
 * Customizations (e.g. learning pathway progress, as a simple example)
-* Consolidate page types (e.g. less than 38?)
 * Macro massacre; find replacements for KS macros that we can’t kill
 * Timely BCD updates; Look into GitHub actions to automatically update BCD on Stumptown MDN
 * Feasibility of work to update KS machinery to serve HTML from GitHub, not DB.
+
+## Editorial workflow
+
 * Workflow for contributing, including preview
 * Workflow for reviewing contribution
-* Inside each docset, what pages should we migrate over, if not 100% (WebAPI, we’re mainly looking at you here)
-* We use definition lists a lot. They don’t work in markdown. Can we use them, or should we simplify? 
 * Tool to autogenerate stumptown pages for Web API ref docs from webidl?
-* A research spike on what pages we need to translate for a locale to be effective. E.g. reference pages probably don't need trans;ations, but we should probably translate our guides and learning pages...having guidelines on this would make locale projects easier to justify.
-* We should research whether an existing product exists that we could use to serve the need Stumptown is aimed at
-* Breadth — we have 38 page types. So far, in the HTML experiment, we are only exploring about 3 or 4. What will the code and the contribution process look like when we have 20, or 30? Will this cause Stumptown to get too complex? We should explore creating some other diverse page type recipes and rendering them, to see what this looks like.
-* L10n is not a part of the HTML experiment. Perhaps we should do this as a separate experiment?
-* Measure how much the different content sets are edited in a certain time period — HTML, CSS, JS, etc., to see how much of a problem this is likely to be.
+
+
+
+
