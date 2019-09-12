@@ -15,11 +15,21 @@ This summary should hopefully let us know at a glance if we are missing anything
 * PR review workload will be sustainable
 * Structured content offers advantages over just migrating to GitHub
 * We can keep structures simple enough
-* We can support other MDN features (simple sidebars, examples, landing pages)
+* We can get simple sidebars to work
+* We can support info boxes in HTML element recipes
+* We can support HTML element pages
+* We can support HTML form input element pages
+* We can support landing pages
+* We can support global attribute pages
+* We can support guides
+* We can render specification tables on Stumptown pages
+* We can render live/interactive examples on Stumptown pages
+* We can write a linter to validate the content of our pages
+* We can render all of the above content types as HTML pages that could be published on MDN
+* We can create a usable workflow for contributors to the HTML content (e.g. document editor/writers)
 ### More details
-* More detailed plan
-* “Stumptowning HTML” list of required features
-* User stories/Epic
+* [More detailed plan](https://github.com/mdn/stumptown-content/blob/master/project-docs/stumptown-html-experiment.md)
+* [User stories/Epic](https://github.com/mdn/sprints/issues/2123)
 
 ## More complex sidebars
 * Owner: ?
