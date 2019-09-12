@@ -11,6 +11,7 @@ This summary should hopefully let us know at a glance if we are missing anything
 * Build the content as a set of web pages and start serving them to MDN users.
 * Switch the contribution workflow for HTML from the Wiki into GitHub.
 ### Assumptions tested
+The failure case is pretty similar for all of these assumptions — these all represent essential features for Stumptown to support; if we can't do these, it won't be viable.
 * Markdown is a good enough format for our docs
 * PR review workload will be sustainable
 * Structured content offers advantages over just migrating to GitHub
