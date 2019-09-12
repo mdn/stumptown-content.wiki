@@ -78,3 +78,7 @@ The failure case is pretty similar for all of these assumptions — these all re
 * We use definition lists a lot. They don’t work in markdown. Can we use them, or should we simplify? 
 * Tool to autogenerate stumptown pages for Web API ref docs from webidl?
 * A research spike on what pages we need to translate for a locale to be effective. E.g. reference pages probably don't need trans;ations, but we should probably translate our guides and learning pages...having guidelines on this would make locale projects easier to justify.
+* We should research whether an existing product exists that we could use to serve the need Stumptown is aimed at
+* Breadth — we have 38 page types. So far, in the HTML experiment, we are only exploring about 3 or 4. What will the code and the contribution process look like when we have 20, or 30? Will this cause Stumptown to get too complex? We should explore creating some other diverse page type recipes and rendering them, to see what this looks like.
+* L10n is not a part of the HTML experiment. Perhaps we should do this as a separate experiment?
+* Measure how much the different content sets are edited in a certain time period — HTML, CSS, JS, etc., to see how much of a problem this is likely to be.
