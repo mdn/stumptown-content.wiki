@@ -103,7 +103,7 @@ The failure case is pretty similar for all of these assumptions — these all re
 * Workflow for contributing, including preview
 * Workflow for reviewing contribution
 * Tool to autogenerate stumptown pages for Web API ref docs from webidl?
-
+* Revision history. What do we need here? Is there any reason we need to keep the old revision history from Kuma? Is it good enough to have a list of historical contrbutors?
 
 
 
