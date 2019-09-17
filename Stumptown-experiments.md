@@ -100,6 +100,7 @@ The failure case is pretty similar for all of these assumptions — these all re
 
 ## Editorial workflow
 
+* User testing for contribution workflow — we ought to do this as early as possible, to see what problems are perceived with the new system by our contributors.
 * Workflow for contributing, including preview
 * Workflow for reviewing contribution
 * Tool to autogenerate stumptown pages for Web API ref docs from webidl?
