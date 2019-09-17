@@ -2,6 +2,16 @@ The following provides links to notes from the Stumptown project group biweekly 
 
 This happens at 4pm UK time every 2 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
 
+## September 18, 2019
+
+Attendees:
+
+Agenda:
+
+* Let's figure out what to do at the November London workweek.
+* Localization — this isn't part of the HTML experiment, but should it be? Should we get Sphinx involved to help figure it out this early?
+* General update on the content and dev sides.
+
 ## September 11, 2019
 
 Attendees: @chrisdavidmills, @ddbeck, @peterbe, @wbamberg, @Elchi3 
