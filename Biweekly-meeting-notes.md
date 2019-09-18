@@ -4,13 +4,43 @@ This happens at 4pm UK time every 2 weeks. Currently we use an internal video sy
 
 ## September 18, 2019
 
-Attendees:
+Attendees: Chris, Peter, Ryan, Tobin
 
-Agenda:
+###Agenda
 
 * Let's figure out what to do at the November London workweek.
 * Localization — this isn't part of the HTML experiment, but should it be? Should we get Sphinx involved to help figure it out this early?
 * General update on the content and dev sides.
+
+### London workweek:
+
+On the content side:
+* The content folks could carry on with the HTML experiment. There is a lot more well-defined work to do here, and being able to work together in the same place will reap dividends.
+* We could also have a discussion about what the contribution workflow should look like, maybe pulling in some devs to talk about this as well and starting to figure out what we need.
+* Localization would also be a good thing to work on. Peter says - the renderer is not a problem - we cold do l10n easily. He is putting en-US in the URLs for everything, and making sure it will be simple to render more locales. On the content side, we could invite Sphinx to London to have a localization discussion (how it could be represented in the content, what an experiment would look like to prove this). We agreed that inviting Sphinx would be good.
+ACTION, Chris: invite Sphinx.
+
+On the dev side:
+
+* Work on solutions for what to do about rendering Kuma content in the intermediary stage, where we still need to render existing content while we get it migrated over to stumptown.
+  * Do an experiment to get CKEditor running with content stored in git.
+  * See how we can get stumptown renderer displaying Kuma content.
+  * Could we use the renderer to generate HTML, and feed this into Kuma?
+* Look at using Kuma as an API backend, so we don't have to reinvent stuff like authentication and whoami (this endpoint, for example, will live on)
+* Also look at what we might need relational databases for in stumptown, e.g. for logins, and keeping track of what courses you've taken.
+* Infrastructure: Do an experiment to show how to build a whole site based on a pull request, to make stumptown rendering updates more efficient.
+
+Joint content/dev work:
+* It would be good to have a discussion about general architecture, and what lives where.  Peter says this is something that comes up quite a bit. Does feature x live in content or renderer? Does styling live in content or renderer? Should we have a discussion about the architecture and where things should be placed, broadly speaking? Even getting to the conclusion that it is too early for now would be OK.
+* Also as a General goal, we should look at coalescing our strategy docs. We have Chris's doc, Will's docs, Peter's docs. Chris's doc is supposed to be a executive summary/doc to rule all docs, but it is not finished yet. We could together looking at what the docs still needs, figure out more detailed pros and cons of the different options for dealing with displaying the current content, and displaying mixed content. Let's do some research, and coalesce the plans!
+  * To break up the mototony, we could do half a day on whiteboarding this stuff, then half a day on coding a prototypeor doing some content work, for a couple of days.
+
+ACTION: Chris to flesh out London work week planning docs, and invite others to do the same.
+
+### Organizational updates
+We have ended up with two GDrive folders for stumptown stuff - Tobin and Chris made one each.
+We agreed to use Chris's folder.
+ACTION, Chris - get those amalgamated
 
 ## September 11, 2019
 
