@@ -42,6 +42,9 @@ We have ended up with two GDrive folders for stumptown stuff - Tobin and Chris m
 We agreed to use Chris's folder.
 ACTION, Chris - get those amalgamated
 
+Old: https://drive.google.com/drive/folders/1PeJbk67eQhBMMk5Js3rYl-DF0qEfcXlF?ths=true
+Hot new place: https://drive.google.com/drive/folders/1ynSTnvD9cp_zgmGmqhkXa0rMGmNUo9P8?ths=true
+
 ## September 11, 2019
 
 Attendees: @chrisdavidmills, @ddbeck, @peterbe, @wbamberg, @Elchi3 
