@@ -23,7 +23,7 @@ ACTION, Chris: invite Sphinx.
 On the dev side:
 
 * Work on solutions for what to do about rendering Kuma content in the intermediary stage, where we still need to render existing content while we get it migrated over to stumptown.
-  * Do an experiment to get CKEditor running with content stored in git.
+  * Do an experiment to replace CKEditor with content stored in git (Peter's note; that thing that has nothing to do with Stumptown).
   * See how we can get stumptown renderer displaying Kuma content.
   * Could we use the renderer to generate HTML, and feed this into Kuma?
 * Look at using Kuma as an API backend, so we don't have to reinvent stuff like authentication and whoami (this endpoint, for example, will live on)
