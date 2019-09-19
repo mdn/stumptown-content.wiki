@@ -103,6 +103,7 @@ The failure case is pretty similar for all of these assumptions — these all re
 * User testing for contribution workflow — we ought to do this as early as possible, to see what problems are perceived with the new system by our contributors.
 * Workflow for contributing, including preview
 * Workflow for reviewing contribution
+  * Steve Jalim mentioned that something like [wagtail-review](https://github.com/wagtail/wagtail-review/) might be suitable, but obviously this exact solution would only work if we used a CMS like Wagtail
 * Tool to autogenerate stumptown pages for Web API ref docs from webidl?
 * Revision history. What do we need here? Is there any reason we need to keep the old revision history from Kuma? Is it good enough to have a list of historical contrbutors?
 
