@@ -2,6 +2,16 @@ The following provides links to notes from the Stumptown project group biweekly 
 
 This happens at 4pm UK time every 2 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
 
+## September 30, 2019
+
+Attendees: Chris
+
+### Agenda
+
+* Planning workweek
+* When are we arriving?
+
+
 ## September 18, 2019
 
 Attendees: Chris, Peter, Ryan, Tobin
