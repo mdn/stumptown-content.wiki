@@ -9,6 +9,7 @@ Attendees: Chris
 ### Agenda
 
 * Planning workweek
+  * see [workweek page](https://docs.google.com/document/d/1NfQCIhvOnno4BQsm8GrHdwkCYFyo7Y_O0WLo6_0PoOs/edit)
 * When are we arriving?
 
 
