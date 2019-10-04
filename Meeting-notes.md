@@ -2,9 +2,71 @@ The following provides links to notes from the Stumptown project group biweekly 
 
 This happens at 4pm UK time every 2 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
 
+## October 4
+
+Attendees: Chris, Will, Daniel, Kadir, Tobin, Peter, Ryan, Gregor
+
+### When are we starting the meeting?
+
+We were agreed that we are all arriving Monday, to start work on Tuesday.
+
+Chris is getting to the office probably by about Midday on Monday, so will be around if anyone wants to meet up for dinner, etc. Chris will also arrange to book restaurants for dinner, if anyone wants it, or is happy to let people make their own plans if they wish.
+
+ACTION: Chris — sort it out.
+
+### What are we doing at the workweek?
+
+In the [stumptown workweek planning document](https://docs.google.com/document/d/1NfQCIhvOnno4BQsm8GrHdwkCYFyo7Y_O0WLo6_0PoOs/edit#), we have written out a number of ideas for things we could work on. We need to work out choosing which ones to work on.
+
+The proposal is to add the following metadata for each piece of work we could work on, and then for that, choose the ones we should concentrate on:
+
+* Whether the item is hard to do asynchronously? There a good candidate for work on together
+* People interested in working on this item
+* Time estimate (e.g. would the item need 2 days? 3?)
+* Priority 
+* Lead person
+* Who else is needed?
+* Outcomes/follow-ons (including resource requirements)
+
+ACTION: Chris to add these meta sections for each item
+
+When we have chosen the items to work on, the lead for each item will create a document to explain what the piece of work is about, so that people can read it and understand what is need for this piece of work. In a similar manner to Will's document on [representing info boxes](https://docs.google.com/document/d/1fwbTs6uoeAfGjjZef3cOOzG1Bx-S8sbLbCBjzx9gBPY/edit#heading=h.98r3vvtunbo).
+
+The document should roughly contain:
+
+* What is the problem?
+* What work is it likely to require?
+* Problems solved by the work
+
+### Presentation of choices for handling migration
+
+Ryan and Tobin gave an update on their migration strategy/planning of what needs to change on the Kuma side. They have lots of discussions, it is going well, and their document outlining the choices should be ready by November.
+
+We can and should discuss this in London.
+
+For this one, the outcome at end of week will hopefully be to come up with a single option to move in the direction of? If not, we should make sure the different options are agreed upon, and next steps written up - the experiments to do to allow us to choose which one to go for.
+
+We also need to provide an estimate of the resource requirements for any experimentation and the actual implementation work.
+
+Kadir mentioned that as well as pros and cons, mitigations should also be included.
+
+Peter - there are lots of documents lying around containing some of this information. We should consolidate them. Ryan/Tobin answered that they have definitely been doing this.
+
+It would be good to have Ryan/Tobin's doc as the top level doc for the dev architecture, and [Chris's planning doc](https://docs.google.com/document/d/1tXBnvfnFu9l5ERbxJThI7z1fmWKPdfW4Uw1reVYEnfc/edit#) as the overall description of the promise Stumptown needs to fulfill.
+
+### Any other questions or points
+
+* Ryan asked what dev resources the content folks would need for London.
+
+Will - it'll mostly be content work, e.g. looking at page types (breadth), or more complex sidebars and how they would be represented. It's mainly a matter of working out how to build the JSON to show what we want, and then have the renderer render it.
+
+* Comment from Ryan later on in his 1:1 with Chris — It's an assumption of all the different migration pathway options that docs won't be structured, and then they can be structured as needed later on.
+
+* Chris said we'd need to think about how quickly we would need to migrate. Would we need to keep the legacy rendering machinery for a long time? What would be the downside of that?
+
 ## September 30, 2019
 
-Attendees: Chris
+Attendees: Chris...
 
 ### Agenda
 
