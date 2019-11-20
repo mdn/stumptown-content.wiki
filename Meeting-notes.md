@@ -9,6 +9,58 @@ This happens at 4pm UK time every 3 weeks. Currently we use an internal video sy
 * Daniel wants first impressions on a wiki scraping strategy: no looking behind the curtain at KS macro calls?
 * (Chris) Talk briefly about what next steps might be (OKR spreadsheet, Q4 tab)
 
+### To fix localised content problem (#253):
+
+* some kind of mapping between the consistent ID, and the heading text in different languages.
+* There are tools for markdown translation that let you translate section by section. If there is a mapping of headings, languages and sections, this would be easy.
+* Also came up last week - whether we can say that front matter is not localizable, to keep things consistent.
+* Also be explicit about what *is* localizable.
+
+Next steps -  Will to make a PR, and see what we think. Or perhaps a YAML file showing what the mappings look like.
+Also - should we have a specific place to put all the meta information.
+
+### Wiki scraping strategy
+
+Daniel has been working on the scraper for the Wiki. Works in phases:
+
+* Go fetch information
+* Complain if it isn't there
+* Fetch page without macro calls
+* This gets somewhat awkward, due to presence of KS macros
+* Is it OK to just concentrate on HTML right now
+* but some things will end up being unlintable because we don't know what the KS macros will produce
+
+Will - complex because you need different things for different macros
+In some of them you want to process the macro into nothing
+In some you want to see the rendered output.
+
+Florian suggestion - when encountering macros we don't want anymore, pass them through, lint the raw source, ignoring the macros,  and then get rid of them upstream.
+
+Sounds risky - should be ok to render all the macros out, but it can get hairy in places.
+
+If removing xref macros upstream, we would be making 1000s of edits that wouldn't be reviewable.
+In GitHub, we would have a bit more safety?
+
+For now - privilege HTML + raw macros.
+
+Need to have a way of automating killing macros, otherwise we can't scrape the docs.
+
+Next steps - Daniel has what he needs now for writing the scraper, and can move forward, issuing warnings on the existance of KS macros.
+
+Then ask Ryan nicely for help with a plan to remove the macro calls safely.
+
+### Things to do in Q4
+
+* Write linter
+* Write recipes for all the structured data types
+* Write a plan for KS macros - go through all KS macros and for each one decide what should be done about it.
+
+Also going forward - write Epics for all the major pieces like Sidebars, KS, etc.
+
+"Preparing content for transition to Github" - more of a breakdown for 2020, more than will fit into 2 srints of 2019.
+
+Next steps - update wording in the OKR spreadsheet.
+
 ## October 9
 
 * Discuss getting rid of KS early on to make migration easier?
