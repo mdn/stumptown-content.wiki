@@ -9,7 +9,7 @@ This happens at 4pm UK time every 3 weeks. Currently we use an internal video sy
 * Daniel wants first impressions on a wiki scraping strategy: no looking behind the curtain at KS macro calls?
 * (Chris) Talk briefly about what next steps might be (OKR spreadsheet, Q4 tab)
 
-### To fix localised content problem (#253):
+### To fix localised content problem (#253)
 
 * some kind of mapping between the consistent ID, and the heading text in different languages.
 * There are tools for markdown translation that let you translate section by section. If there is a mapping of headings, languages and sections, this would be easy.
