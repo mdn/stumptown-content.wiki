@@ -2,7 +2,7 @@ The following provides links to notes from the Stumptown content project meeting
 
 This happens at 4pm UK time every 3 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
 
-## November 19
+## November 20
 
 ### Agenda
 * Have a think about https://github.com/mdn/stumptown-content/issues/253.
