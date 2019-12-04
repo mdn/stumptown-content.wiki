@@ -2,6 +2,10 @@ The following provides links to notes from the Stumptown content project meeting
 
 This happens at 4pm UK time every 3 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
 
+## December 4
+
+* Review plan for next sprint
+
 ## November 20
 
 ### Agenda
