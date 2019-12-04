@@ -15,7 +15,7 @@ This basically involved auditing all the KS macros, then
 In the next sprint, we would aim to do:
 
 * US [2518](https://github.com/mdn/sprints/issues/2518) and [2519](https://github.com/mdn/sprints/issues/2519): these are about linting, Daniel would handle. 
-* US [2520](https://github.com/mdn/sprints/issues/2520) - Will to do this, Florian can help with information on macros used in the JS section. This is somewhat dependent on the previous two USes, but a start cna be made at least.
+* US [2520](https://github.com/mdn/sprints/issues/2520): Will to do this, Florian can help with information on macros used in the JS section. This is somewhat dependent on the previous two USes, but a start cna be made at least.
 
 The other USes are dependent on dev input - writing robots to render/remove, etc. These are also blocked on the above. Will to talk to Tobin about our needs here.
 
