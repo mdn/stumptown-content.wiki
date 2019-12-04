@@ -4,7 +4,42 @@ This happens at 4pm UK time every 3 weeks. Currently we use an internal video sy
 
 ## December 4
 
-* Review plan for next sprint
+In this meeting, we reviewed the plan for the next sprint. Will wrote an [Epic covering "dealing with KumaScript"](https://github.com/mdn/sprints/issues/2517).
+
+This basically involved auditing all the KS macros, then
+
+* Remove - replace macro call with static HTML
+* Render - render out what the KS macro produces
+* Replace - build new functionality in 
+
+In the next sprint, we would aim to do:
+
+* US [2518](https://github.com/mdn/sprints/issues/2518) and [2519](https://github.com/mdn/sprints/issues/2519): these are about linting, Daniel would handle. 
+* US [2520](https://github.com/mdn/sprints/issues/2520) - Will to do this, Florian can help with information on macros used in the JS section. This is somewhat dependent on the previous two USes, but a start cna be made at least.
+
+The other USes are dependent on dev input - writing robots to render/remove, etc. These are also blocked on the above. Will to talk to Tobin about our needs here.
+
+After all this work is dealt with for all areas, KS *should* no longer be a problem
+
+Florian wonders how hard the dev parts would be - we have a Kuma bot that can do this kind of automated stuff, which Ryan wrote a while ago. We also have the render document command, which would be useful here.
+
+Can we also run these tools, get a diff first, then check it out to make sure we are not breaking things before committing to changes? We need some kind of safety net.
+
+### Future
+
+We could go for breadth or depth
+
+Next user story may well look at rendering things in the structure that we can't do in markdown.
+
+If we have this work done and KS macros rendered out, we can probably do auto conversion across to (unstructured) content in markdown.
+
+Will probably adopt a T-shaped approach - do depth first, to make sure all levels will work for a slice, and then do breadth across different areas (e.g. KS macros, then other stuff).
+
+### Other considerations
+
+Florian is out for December, so Daniel would also need to be BCD caretaker over (some of) December. Might affect availability for Stumptown work slightly
+
+When triaging KS macros, we need to do this publicly and deliberately, make sure we have worked out the needs of their users, and the issues around each one. This can't be one person's choice.
 
 ## November 20
 
