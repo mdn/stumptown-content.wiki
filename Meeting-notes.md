@@ -15,6 +15,22 @@ Get rid of KumaScript
 
 What else should we include?
 
+Will - It would be best to promise just doing this for JS in Q1; we honestly can't easily estimate this right now.
+
+It does have dev dependencies — Will has already talked to Tobin about this, and Tobin thinks we can start work on this in January.
+
+The current linter work is nearly done; Daniel could go on to finding HTML structures, CSS classes, and other stuff to find. Maybe also complex live example cases? Maybe we don't need this until later on. These also come under the heading of "things to replace".
+
+Daniel - sounds reasonable for next sprint. Also interested in looking at the scraper, but maybe urgent yet.
+
+Will - during the triage work, we classify macros as remove, render or replace. Replace means the scraper having to do work - pull the doc content out, replace the KS with something else.
+
+An interesting case in point is the "next/previous" links you get on article sequences. We'd prpbably replace these with chapter lists, then during the build step, prev/next links would automatically get generated on the appropriate pages. Could the scraper also handle this?
+
+Daniel - this would be tricky. How many pages would we be talking? Get these chapter lists created manually?
+
+Locales are a problem - really add to the number we've got to deal with. We could maybe just let them break, or in this case, remove the previous/next links?
+
 ## December 4
 
 In this meeting, we reviewed the plan for the next sprint. Will wrote an [Epic covering "dealing with KumaScript"](https://github.com/mdn/sprints/issues/2517).
