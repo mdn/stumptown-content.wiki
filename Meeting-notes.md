@@ -2,6 +2,19 @@ The following provides links to notes from the Stumptown content project meeting
 
 This happens at 4pm UK time every 3 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
 
+## December 18
+
+* Chris - I wanted to check in on what work we think might get done in Q1 2020. I currently have this:
+
+Get rid of KumaScript
+ - Triage KS macros
+ - Linter work
+ - Render
+ - Remove
+ - Decide what needs replacing
+
+What else should we include?
+
 ## December 4
 
 In this meeting, we reviewed the plan for the next sprint. Will wrote an [Epic covering "dealing with KumaScript"](https://github.com/mdn/sprints/issues/2517).
