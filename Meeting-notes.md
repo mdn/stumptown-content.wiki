@@ -1,6 +1,46 @@
 The following provides links to notes from the Stumptown content project meeting.
 
-This happens at 4.30pm UK time every 3 weeks. Currently we use an internal video system for the meetings, but we are thinking about opening up the meetings for public participation. Stay tuned!
+## January 8th
+
+### Agenda
+
+#### Planning for the next sprint
+
+* Florian wants to take [JS docs: Have constructor pages instead of prototype pages](https://github.com/mdn/sprints/issues/2571), which sounds good. It should probably be broken down further.
+
+There are 2 other user stories that look promising, both of which can also be broken down further.
+
+**[Design and implement replacements for all appropriate macros in our JavaScript documentation](https://github.com/mdn/sprints/issues/2525)**
+(**for Will?**)
+
+Based on [the triage](https://github.com/mdn/sprints/issues/2520#issuecomment-571816030) this breaks down into:
+
+1. implement JS sidebars
+2. [implement Next/Previous](https://github.com/mdn/stumptown-content/issues/265)
+3. implement info boxes for JS properties
+4. update landing pages in the Wiki to be "stumptown compatible"
+5. [resolve some live sample loose ends](https://github.com/mdn/stumptown-content/issues/242)
+
+I think we should discuss 1 in Berlin. I'd suggest working on, in order: 5, 4, 2 and 3. Obviously I won't get all of these done.
+
+**[Scrape KumaScript macro calls from our JS docs into their replacement form](https://github.com/mdn/sprints/issues/2526)**
+(**for Daniel**)
+
+Also breaks down into multiple stories.
+* Maybe for a first story, just scrape docs into Markdown as-is, with basic metadata (e.g. title and URL).
+
+Then, extend it to convert some macros:
+
+* simpler things:
+    * compat
+    * interactive examples
+    * spec tables
+
+* more complex things:
+    * live samples (will need tweaks to the Wiki pages to be "stumptown compatible")
+    * jsindex and ListSubPages
+
+There are some tricky questions about how some things (e.g. chapter lists) can be auto-scraped. Talk about this in Berlin?
 
 ## December 18
 
