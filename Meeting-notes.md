@@ -10,7 +10,7 @@ The following provides links to notes from the Stumptown content project meeting
 
 There are 2 other user stories that look promising, both of which can also be broken down further.
 
-**[Design and implement replacements for all appropriate macros in our JavaScript documentation](https://github.com/mdn/sprints/issues/2525)**
+* **[Design and implement replacements for all appropriate macros in our JavaScript documentation](https://github.com/mdn/sprints/issues/2525)**
 (**for Will?**)
 
 Based on [the triage](https://github.com/mdn/sprints/issues/2520#issuecomment-571816030) this breaks down into:
@@ -23,8 +23,8 @@ Based on [the triage](https://github.com/mdn/sprints/issues/2520#issuecomment-57
 
 I think we should discuss 1 in Berlin. I'd suggest working on, in order: 5, 4, 2 and 3. Obviously I won't get all of these done.
 
-**[Scrape KumaScript macro calls from our JS docs into their replacement form](https://github.com/mdn/sprints/issues/2526)**
-(**for Daniel**)
+* **[Scrape KumaScript macro calls from our JS docs into their replacement form](https://github.com/mdn/sprints/issues/2526)**
+(**for Daniel?**)
 
 Also breaks down into multiple stories.
 * Maybe for a first story, just scrape docs into Markdown as-is, with basic metadata (e.g. title and URL).
