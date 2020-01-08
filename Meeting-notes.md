@@ -2,6 +2,15 @@ The following provides links to notes from the Stumptown content project meeting
 
 ## January 8th
 
+### Notes
+
+* We mostly followed and assented to the plan in the agenda below.
+* Florian's work ought to reduce or eliminate the use of the `page` macro in JS pages. He's not going to demacro-ify the localized pages, but he's going to warn localizers.
+* We talked a bit about transclusion and DRYing out docs. Will noted the risk of removing a macro like page (as potentially destructive) but noted that transclusion is not always worth it. If you're going to do content reuse, then it should be organized and planned, not ad-hoc. Consequently, `page` seems ripe for removal.
+* Will explained how he came to the order for the design and implementation work and why we'll work on it out of order (partly because it'll be easier to do some things in person in Berlin). Will asked if the proposed work order was OK and consensus was that it was OK.
+* Florian asked if any work needed to be done before Berlin. It was decided that nothing in particular was needed, but that simply working on the specific issues raised would probably raise questions to answer in Berlin.
+* We talked about issues of scraping context-sensitive stuff like sidebars and `next`/`previous` macros. We speculated that the scraper might not have to do everything: scraping might be one phase and some post-processing might happen after that (e.g., collect information _about_ next/previous, then constructing or validating chapter lists after scraping). We decided that we'll have better answers for these questions by actually trying to build something.
+
 ### Agenda
 
 #### Planning for the next sprint
