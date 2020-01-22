@@ -1,5 +1,11 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## January 21
+
+### Agenda
+
+* Planning for All-Hands work
+
 ## January 8th
 
 ### Notes
