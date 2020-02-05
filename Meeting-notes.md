@@ -10,6 +10,7 @@ The following provides links to notes from the Stumptown content project meeting
     * remove title attribute from `xref` output (this blocks us from rendering `xref` macros)
     * remove badge macros
       * Decide what to do with `optional_inline`
+    * (from the above point — I think a key takeaway from Will's mail was "consequence of shallow structure"). This might be worth discussing more, for example in light of requests like [this one](https://discourse.mozilla.org/t/request-to-add-default-display-type-to-html-reference-elements/53302).
   * P2s
     * update linter to recognise all JS page types
     * fix tags for JS pages
