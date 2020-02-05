@@ -1,5 +1,23 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## February 5
+
+### Agenda
+
+* Consider what do in sprint Alpha/Bravo
+  * P1s
+    * make linter's macro identification more reliable (e.g. use the KS parser itself)
+    * remove title attribute from `xref` output (this blocks us from rendering `xref` macros)
+    * remove badge macros
+      * Decide what to do with `optional_inline`
+  * P2s
+    * update linter to recognise all JS page types
+    * fix tags for JS pages
+    * implementing stumptown macro replacements:
+      * implement next/previous links
+      * implement banners/headers
+      * prototype sidebar implementation
+
 ## January 21
 
 ### Agenda
