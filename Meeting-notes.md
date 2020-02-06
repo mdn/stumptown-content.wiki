@@ -2,6 +2,32 @@ The following provides links to notes from the Stumptown content project meeting
 
 ## February 5
 
+### Notes
+
+* The upcoming sprint is long: Should we put more stuff in it? We've never done a long sprint like this before. We'll have to just try out an amount of work and see how it goes.
+
+#### P1s for sprint Alfa-Bravo
+
+* Macro identification: we need to get more reliable (i.e., parse macros the same way KumaScript itself parses them). Daniel has already started on this and will complete it in this sprint.
+* Removing `xref` macros: Will said it'd be nice to dispose of them, but this work has been delayed because getting up and running with Kuma is a pain. The set up instructions seem to be wrong; a PR to update the Kuma README may be needed.
+* Removing badges: these are hard to maintain and are good targets for removal.
+  * For example, "Experimental" badges have a tendency to go stale because experimental stuff rarely stays experimental.
+  * Rachel Andrew cleaned up experimental badges in CSS docs. High confidence experimental can be removed.
+  * Deprecation badges on links can be removed, because the linked page can say its deprecated.
+  * `optional_inline` and `readonly_inline` macros are harder to remove because they're not on links. Removing them loses some content, which lowers quality. Rendering them out might lose some styling in scraping. Some discussion on strategies to retain this content when we do scrape. Consensus was that it was OK to render out, if the HTML to be rendered out is sensible.
+* Chris asked about the difference between Deep Structure and Shallow Structure.
+  * There is no clear definition. It's about how much structure you apply to the content in stumptown.
+  * Florian gave an example: a method could be a single blob of text, or you can have structured name, parameter, and return value content.
+
+#### P2s for sprint Alfa-Bravo
+
+* Talked a little about P2s; more broad strokes than detailed discussion here.
+* ID recipe types for JS pages
+* Fix tags for en-US JS pages (following on recipe identification)
+* Can we get to linting based on recipes or scraping in this sprint? Not sure, let's find out.
+* Florian emphasized that our goal for Q1 is to remove/render/replace macros from JS docs. Let's be sure to keep moving on that.
+
+
 ### Agenda
 
 * Consider what do in sprint Alpha/Bravo
