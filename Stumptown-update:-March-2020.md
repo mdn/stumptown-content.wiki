@@ -38,7 +38,7 @@ Our (ambitious) goal for the next sprint is **scrape a single JS class and its s
 
 ### Writing a scraper
 
-To do this we'll need to write a scraper. To start, Daniel has a story to scrape a single JavaScript page to minimally useful Stumptown Markdown (https://github.com/mdn/sprints/issues/2950). Once we have this foundation we'll extend it to handle more structured Markdown elements, and more pages.
+To do this we'll need to write a scraper. To start, Daniel has a story to scrape a single JavaScript page to minimally useful structured Markdown (https://github.com/mdn/sprints/issues/2950). Once we have this foundation we'll extend it to handle more structured Markdown elements, and more pages.
 
 ### Extending the linter
 
