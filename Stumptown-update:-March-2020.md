@@ -48,7 +48,7 @@ We're also going to continue to build on the linter. At the moment it only lints
 
 There are still two macro replacements we want to support in stumptown:
 
-* banners/headers: https://github.com/mdn/stumptown-content/issues/306
+* banners/headers: https://github.com/mdn/stumptown-renderer/issues/350
 * next/previous links: https://github.com/mdn/stumptown-content/issues/265
 
 We should also decide whether we want to support info boxes at this point, or whether we should just treat them as unstructured blobs for now.
