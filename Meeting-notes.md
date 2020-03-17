@@ -1,5 +1,11 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## March 17th
+
+### Agenda
+
+* Chris to update team on stumptown/Yari strategy talks.
+
 ## February 5
 
 ### Notes
