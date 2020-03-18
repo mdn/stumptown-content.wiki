@@ -5,6 +5,8 @@ The following provides links to notes from the Stumptown content project meeting
 ### Agenda
 
 * Chris to update team on stumptown/Yari strategy talks.
+* (Daniel) What's the plan for planning?
+* (Daniel) Any prep needed for Stumptown intro tomorrow?
 
 ## February 5
 
