@@ -1,6 +1,6 @@
 The following provides links to notes from the Stumptown content project meeting.
 
-## March 17th
+## March 18th
 
 ### Agenda
 
