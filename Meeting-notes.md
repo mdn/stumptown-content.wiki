@@ -1,5 +1,22 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## April 1st
+
+### Agenda
+
+* Q1/2/3 objective: English Key doc sets and pages cleaned up
+  * E: Clean up JS docs
+    * US: Write page structure recipes and update linter to lint pages against recipes
+    * US: Clean up page structure
+  * Clean up CSS docs
+    * US: Write page structure recipes and update linter to lint pages against recipes
+    * US: Clean up page structure
+  * Clean up HTML docs
+    * US: Write page structure recipes and update linter to lint pages against recipes
+    * US: Clean up page structure
+
+KS macros - separate objective; Q3
+
 ## March 18th
 
 ### Agenda
