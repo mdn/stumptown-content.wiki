@@ -17,6 +17,18 @@ The following provides links to notes from the Stumptown content project meeting
 
 KS macros - separate objective; Q3
 
+Subtasks:
+
+* Write page recipes that define the structure of the page types in the docset
+* Update linter so that it lints these page types — internal structures should be linted as well as top level structures.
+* Enable the linter to run on new contributions, and flag edits that introduce failures.
+* Update the structure of the doc sets’ pages so that they pass the linter.
+  * Would this includes removing the parts of the HTML structure that won’t work in markdown, such as description lists and semantic elements with style hook classes, as described in Will’s document here? https://docs.google.com/document/d/1in5hunkSUs1eTZ9ZjPe6ZJFH-MVVAKYVxxeMXv2VQ8U/edit#heading=h.flofqmt3hoar
+
+When are we done:
+
+Clean up done for all of en-US /Web
+
 ## March 18th
 
 ### Agenda
