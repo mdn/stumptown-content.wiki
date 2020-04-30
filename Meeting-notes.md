@@ -1,5 +1,42 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## April 29th
+
+### Fixing JS linting errors
+
+Difficult as this is a moving target. Having fixed JS class headings we now have ~1000 errors, up from ~100 yesterday. 700 of these are from `{{jsxref}}` calls. Should we remove the macro calls, or update the linter to be tolerant of these calls instead of plain links? We are still nervous about removing them, but noted that we did remove `{{domxref}}`, `{{bug}}` and `{{glossary}}` from the JS docs and noone has complained.
+
+**Action: Decide whether to render-out jsxref for JS classes (I vote yes!).**
+
+### "handler not implemented" warnings
+
+Florian pointed out that we still have some "handler not implemented" warnings, in particular for `data.interactive_example?`. Some of these are perhaps implicitly tested by testing ingredient order. Some might mean we have more linter to implement.
+
+**Action: Florian will raise an issue so we can talk async about these.**
+
+### CSS property recipe: shorthand properties
+
+We talked a bit about the draft CSS property recipe (https://github.com/mdn/stumptown-content/issues/396#issuecomment-620898846) and in particular the question of whether we should do something special for shorthand properties. The main place this is exposed in the docs is in the short description, where we want to say something like "The `background` property is a shorthand for the following properties:...". Should we have a special recipe for shorthand properties? Should we have a special short-description ingredient for them?
+
+Daniel: three possibilities:
+
+* don't worry about requiring a different short description for shorthand properties. If we ever scrape them into a structured form, we could just generate this.
+
+* model it explicitly as a shorthand-short-description ingredient.
+
+* don't model it as a separate ingredient, but have a special custom check to lint it anyway, just as we do for things like macros.
+
+**Action: Discuss this further in the bug.**
+
+### Linting ingredient order
+
+Daniel's concerned that the lint-ingredient-order work is a big change with lots of code. He's considering as an alternative using the ingredient handlers to help indicate which ingredients we have seen, so checking the order is simpler. But this raises two drawbacks:
+
+* every ingredient must then have its own handler
+* there's a dependency between ingredient handlers and the lint-ingredient-order check
+
+Will: these drawbacks don't seem too severe. But we'd need to understand the issues in more detail. Daniel will open a PR with all the code changes for us to discuss this further.
+
 ## April 1st
 
 ### Agenda
