@@ -6,7 +6,7 @@ The following provides links to notes from the Stumptown content project meeting
 
 Difficult as this is a moving target. Having fixed JS class headings we now have ~1000 errors, up from ~100 yesterday. 700 of these are from `{{jsxref}}` calls. Should we remove the macro calls, or update the linter to be tolerant of these calls instead of plain links? We are still nervous about removing them, but noted that we did remove `{{domxref}}`, `{{bug}}` and `{{glossary}}` from the JS docs and noone has complained.
 
-**Action: Decide whether to render-out jsxref for JS classes (I vote yes!).**
+**Action: Decide whether to render-out jsxref for JS classes (Will votes yes!).**
 
 ### "handler not implemented" warnings
 
@@ -26,7 +26,7 @@ Daniel: three possibilities:
 
 * don't model it as a separate ingredient, but have a special custom check to lint it anyway, just as we do for things like macros.
 
-**Action: Discuss this further in the bug.**
+**Action, everyone: Discuss this further in the bug.**
 
 ### Linting ingredient order
 
@@ -35,7 +35,9 @@ Daniel's concerned that the lint-ingredient-order work is a big change with lots
 * every ingredient must then have its own handler
 * there's a dependency between ingredient handlers and the lint-ingredient-order check
 
-Will: these drawbacks don't seem too severe. But we'd need to understand the issues in more detail. Daniel will open a PR with all the code changes for us to discuss this further.
+Will: these drawbacks don't seem too severe. But we'd need to understand the issues in more detail.
+
+**Action: Daniel open a PR for us to discuss this further.**
 
 ## April 1st
 
