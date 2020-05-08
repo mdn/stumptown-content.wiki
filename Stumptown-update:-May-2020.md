@@ -24,7 +24,7 @@ In the last sprint we were working on four things:
 
 ### Tests for the linter
 
-Daniel [added a test framework for the linter](https://github.com/mdn/stumptown-content/pull/395): this gives us confidence that our linter is checking the things want, and makes it much quicker and safer to change the linter. We've also added tests for many of the linter checkers, and found it a quick and relatively painless experience.
+Daniel [added a test framework for the linter](https://github.com/mdn/stumptown-content/pull/395): this gives us confidence that our linter is checking the things we expect, and makes it much quicker and safer to change the linter. We've also added tests for many of the linter checkers, and found it a quick and relatively painless experience.
 
 ### JavaScript ingredient handlers
 
