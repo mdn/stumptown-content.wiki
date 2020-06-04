@@ -42,5 +42,14 @@ This was slower than we expected, mostly because the JS cleanup work ended up ta
 
 ### Implementing the CSS linter
 
+Our main goal for this sprint is to [finish updating the linter for our CSS docs](https://github.com/mdn/sprints/issues/3170). This means:
+* deciding which page structures we want to require for CSS
+* implementing the linter to check our CSS docs against these structures
 
+### Fixing CSS linter errors
 
+We'd also like to make good progress [fixing CSS linter errors](https://github.com/mdn/sprints/issues/3139), although we don't expect to finish in this sprint.
+
+### Writing WebAPI recipes
+
+We'd also like to make good progress [writing recipes for the WebAPI docs](https://github.com/mdn/sprints/issues/3137), so we can get started updating the linter in the sprint after this.
