@@ -8,7 +8,7 @@ The main goal of this sprint was to finish implementing the linter for the JS do
 
 ### Implementing linting for JavaScript docs
 
-Daniel landed the last part of the work to lint the order in which page elements (ingredients) appear in the page. This generated a lot of errors!
+Daniel landed the last part of the work to [lint the order in which page elements (ingredients) appear in the page](https://github.com/mdn/stumptown-content/pull/438). This generated a lot of errors!
 
 ### Fixing linter errors in the JavaScript docs
 
