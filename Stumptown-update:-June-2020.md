@@ -1,6 +1,6 @@
 The overall goal we are working towards is: **lint and fix up key Open Web docs content, including JS, CSS, HTML, HTTP, and WebAPI P1 docs**.
 
-We're currently working on finishing up the JS docs (~900 pages). Next up is CSS (~1000 pages), and after that WebAPIs (~1100 pages).
+We're currently working on finishing the JS docs (~900 pages). Next up is CSS (~1000 pages), and after that WebAPIs (~1100 pages).
 
 ## Last sprint (Golf-Hotel)
 
