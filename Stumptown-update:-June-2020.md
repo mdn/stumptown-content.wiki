@@ -14,7 +14,7 @@ Daniel landed the last part of the work to [lint the order in which page element
 
 We are agonizingly close to 0 errors for the JavaScript docs as I write this. Work here included:
 * [writing a lot of examples for pages that were missing them](https://github.com/mdn/stumptown-content/issues/411)
-* [adding specifications to `SpecData.json` that were missing](https://github.com/mdn/kumascript/pull/1380)
+* [adding missing specifications to `SpecData.json`](https://github.com/mdn/kumascript/pull/1380)
 * [reorganizing pages to make them follow a consistent order](https://github.com/mdn/stumptown-content/issues/447)
 * [reworking our `Proxy` documentation so it makes more sense](https://github.com/mdn/sprints/issues/3268)
 
