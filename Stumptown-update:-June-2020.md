@@ -44,7 +44,7 @@ This was slower than we expected, mostly because the JS cleanup work ended up ta
 
 Our main goal for this sprint is to [finish updating the linter for our CSS docs](https://github.com/mdn/sprints/issues/3170). This means:
 * deciding which page structures we want to require for CSS
-* implementing the linter to check our CSS docs against these structures
+* updating the linter to check our CSS docs against these structures
 
 ### Fixing CSS linter errors
 
