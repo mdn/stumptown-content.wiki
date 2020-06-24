@@ -10,6 +10,16 @@ The following provides links to notes from the Stumptown content project meeting
 
 * (Will) is on PTO next week.
 
+### Notes
+
+* Will asked for feedback on the open recipe PRs for [selectors](https://github.com/mdn/stumptown-content/pull/488) and [at-rules](https://github.com/mdn/stumptown-content/pull/493).
+
+* We had an interesting discussion about whether we should include BCD for types and functions. There seems to be a common feeling that it's not very appropriate, but that the alternative tends to lead to duplication of data. Some discussion of techniques in BCD that could help with that, potentially. Will will dig through the CSS types and functions and present more info in the issues, to help us reach a decision.
+
+* Florian said we might be getting more help on fixing CSS linter errors, especially if Sheppy and Janet don't get the help they need to improve our security docs. Yay!
+
+* We talked about where we are with the linter. After `data.constituent_properties`, we don't expect to have many more ingredient handlers to write, although we might want one for `data.applicable_properties` for [selectors](https://github.com/mdn/stumptown-content/pull/488). But we are likely close to having the linter implemented for CSS, and feeling pretty good about it.
+
 ## April 29th
 
 ### Fixing JS linting errors
