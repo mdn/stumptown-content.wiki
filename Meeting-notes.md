@@ -4,7 +4,7 @@ The following provides links to notes from the Stumptown content project meeting
 
 ### Agenda
 
-* (Will) CSS recipe PRs: [selectors](https://github.com/mdn/stumptown-content/pull/488) and [at-rules](https://github.com/mdn/stumptown-content/pull/493). Recipes for CSS functions and data types are to follow.
+* (Will) CSS recipe PRs: [selectors](https://github.com/mdn/stumptown-content/pull/488) and [at-rules](https://github.com/mdn/stumptown-content/pull/493). I hope to file PRs for CSS functions and data types in the next day or two.
 
 * (Will) wonders about the validity of including BCD for items like types and functions, which are sort of reusable bits of functionality.
 
