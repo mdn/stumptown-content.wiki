@@ -8,7 +8,7 @@ The following provides links to notes from the Stumptown content project meeting
 
 * (Will) wonders about the validity of including BCD for items like types and functions, which are sort of reusable bits of functionality.
 
-* (Will) is on PTO next week. In a cabin by a lake.
+* (Will) is on PTO next week.
 
 ## April 29th
 
