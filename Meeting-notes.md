@@ -1,5 +1,15 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## June 24
+
+### Agenda
+
+* (Will) CSS recipe PRs: [selectors](https://github.com/mdn/stumptown-content/pull/488) and [at-rules](https://github.com/mdn/stumptown-content/pull/493). Recipes for CSS functions and data types are to follow.
+
+* (Will) wonders about the validity of including BCD for items like types and functions, which are sort of reusable bits of functionality.
+
+* (Will) is on PTO next week. In a cabin by a lake.
+
 ## April 29th
 
 ### Fixing JS linting errors
