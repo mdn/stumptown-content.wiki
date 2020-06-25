@@ -16,7 +16,7 @@ The following provides links to notes from the Stumptown content project meeting
 
 * We had an interesting discussion about whether we should include BCD for types and functions. There seems to be a common feeling that it's not very appropriate, but that the alternative tends to lead to duplication of data. This is a very similar problem to the great mixin debate. We had some discussion of techniques in BCD that could help with that, potentially. Will will dig through the CSS types and functions and present more info in the issues, to help us reach a decision.
 
-* Florian said we might be getting more help on fixing CSS linter errors, especially if Sheppy and Janet don't get the help they need to improve our security docs. Yay!
+* Florian said we might be getting more help on fixing CSS linter errors, especially if Sheppy and Janet don't get the help they need to improve our security docs. And Chris should be able to help with fixing some linter errors as well. Yay!
 
 * We talked about where we are with the linter. After `data.constituent_properties`, we don't expect to have many more ingredient handlers to write, although we might want one for `data.applicable_properties` for [selectors](https://github.com/mdn/stumptown-content/pull/488). But we are likely close to having the linter implemented for CSS, and feeling pretty good about it.
 
