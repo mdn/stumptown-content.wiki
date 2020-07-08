@@ -1,5 +1,16 @@
 The following provides links to notes from the Stumptown content project meeting.
 
+## July 8
+
+We talked about priorities for the Kilo-Lima sprint.
+
+* Will should prioritize work on preparing to lint Web API docs, to get us ahead of things for the next sprint after this.
+* We expect to get help in this sprint from Val and Sheppy. Yay! The CSS issues the linter has reported (https://github.com/mdn/sprints/issues/31390) are highly variable: some are very well-defined and could easily be worked on by people new to the project, some (especially [fixing up data.examples](https://github.com/mdn/sprints/issues/3434)) are going to be a lot more complicated. We should highlight stories in the former category, that people can help us with.
+* We should somehow try to make the data.examples linter errors more tractable: probably spend a bit of time analyzing the issues found and splitting up the work to fix them.
+* We should have a new user story for archiving old pages, based on the criteria used for BCD and used to archive JS docs (I believe this is basically: no major browsers have supported it for 2 years?)
+
+On https://github.com/mdn/sprints/issues/3171#issuecomment-655197948: we should write a new recipe for CSS keywords, even though there are only 4 pages in this category :(.
+
 ## June 24
 
 ### Agenda
